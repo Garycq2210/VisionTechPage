@@ -1,0 +1,214 @@
+/* ==========================================
+   SECCIÓN OFERTAS
+========================================== */
+
+.offers {
+    width: min(1200px, 92vw);
+    max-width: none;
+    margin: 0 auto;
+    padding: 55px 30px 60px;
+}
+
+/* Título principal */
+.offers__title {
+    font-size: clamp(36px, 4vw, 48px);
+    font-weight: 800;
+    color: #ffffff;
+    margin-bottom: 28px;
+    letter-spacing: -1px;
+    line-height: 1.1;
+}
+
+.offers__title span {
+    color: #f71924;
+}
+
+/* Grid de ofertas */
+.offers__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+    width: 100%;
+}
+
+/* Card individual */
+.offers__item {
+
+    width: 100%;
+    aspect-ratio: 4 / 5;
+
+    background: #0f0f11;
+    border-radius: 20px;
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.offers__item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.65);
+}
+
+/* Imagen */
+.offers__img {    
+    width: 100%;
+    height: 80%;
+    display: block;
+    object-fit: contain;
+}
+
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+/* =========================================================
+   OFERTAS - ESCRITORIO GRANDE
+   1600px en adelante
+========================================================= */
+
+@media (min-width: 1600px) {
+
+    .offers {
+        width: min(94vw, 1700px);
+        padding: 70px 0 80px;
+    }
+
+    .offers__title {
+        font-size: clamp(58px, 3.4vw, 76px);
+        line-height: 1.05;
+        letter-spacing: -1.6px;
+        margin-bottom: 38px;
+    }
+
+    .offers__grid {
+        gap: clamp(34px, 3vw, 58px);
+    }
+
+    .offers__item {
+        aspect-ratio: 16 / 11;
+        max-height: 640px;
+        border-radius: 28px;
+        padding: 18px;
+    }
+
+    .offers__img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+}
+
+
+/* =========================================================
+   OFERTAS - ESCRITORIO EXTRA GRANDE
+   2100px en adelante / 2560x1440
+========================================================= */
+
+@media (min-width: 2100px) {
+
+    .offers {
+        width: min(94vw, 2200px);
+        padding: 90px 0 100px;
+    }
+
+    .offers__title {
+        font-size: clamp(82px, 3.7vw, 104px);
+        line-height: 1.02;
+        letter-spacing: -2.4px;
+        margin-bottom: 52px;
+    }
+
+    .offers__grid {
+        gap: clamp(50px, 3vw, 78px);
+    }
+
+    .offers__item {
+        aspect-ratio: 16 / 10;
+        max-height: 780px;
+        border-radius: 38px;
+        padding: 26px;
+    }
+
+    .offers__img {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+}
+
+@media (max-width: 1200px) {
+    .offers {
+        max-width: 1000px;
+        padding: 45px 20px 55px;
+    }
+
+    .offers__title {
+        font-size: 42px;
+        margin-bottom: 16px;
+    }
+
+    .offers__grid {
+        gap: 22px;
+    }
+}
+
+@media (max-width: 992px) {
+    .offers {
+        padding: 40px 20px 50px;
+    }
+
+    .offers__title {
+        text-align: center;
+        font-size: 38px;
+        margin-bottom: 16px;
+    }
+
+    .offers__grid {
+        gap: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .offers {
+        padding: 35px 15px 45px;
+    }
+
+    .offers__title {
+        text-align: center;
+        font-size: 32px;
+        margin-bottom: 14px;
+    }
+
+    .offers__grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .offers__item {
+        aspect-ratio: 4 / 5;
+        padding: 8px;
+    }
+}
+
+@media (max-width: 480px) {
+    .offers {
+        padding: 30px 12px 40px;
+    }
+
+    .offers__title {
+        font-size: 28px;
+        margin-bottom: 12px;
+    }
+
+    .offers__item {
+        border-radius: 16px;
+        padding: 6px;
+    }
+}

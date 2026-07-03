@@ -1,0 +1,366 @@
+.clients-section{
+    width: min(1400px, 92vw);
+    max-width: none;
+    margin: auto;
+    padding: 50px 20px 80px;
+}
+
+.clients-title{
+    text-align:center;
+    font-size:58px;
+    font-weight:300;
+    margin-bottom:60px;
+    color:white;
+}
+.client-card.fading {
+    opacity: 0;
+}
+        
+/*============================*/
+.clients-container{
+    display:flex;
+    justify-content:center;
+    gap:32px;
+}
+
+/*============================*/
+.client-card{
+    width: 100%;
+    border-radius: 22px;
+    overflow: hidden;
+    background: #1c1c20;
+    border: none;
+    transition: opacity 0.8s ease-in-out, transform 0.35s ease;
+    opacity: 1;
+    flex: 1;
+    max-width: 320px;
+    min-height: 350px;
+}
+
+.client-card:hover{
+    transform:translateY(-6px);
+    /* Eliminamos el borde y sombra del card */
+    border-color: transparent;
+    box-shadow: none;
+}
+
+/*============================*/
+.client-image{
+    height:240px;
+    background:#44474d;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    /* Agregamos el borde rojo solo a la imagen */
+    border:1px solid rgba(255,30,38,.55);
+    border-radius:22px 22px 0 0; /* Mantiene el borde redondeado solo arriba */
+    transition:.35s;
+}
+
+.client-card:hover .client-image{
+    border-color:#ff2028;
+    box-shadow:0 0 25px rgba(255,30,38,.15);
+}
+
+.client-image img{
+    width:230px;
+}
+
+/*============================*/
+.client-info{
+    padding:28px 30px 35px;
+}
+
+.client-category{
+    display:inline-block;
+    background:#8c1015;
+    color:white;
+    font-size:13px;
+    padding:2px 8px;
+    margin-bottom:12px;
+}
+
+.client-info h2{
+    font-size:28px;
+    font-weight:400;
+    margin-bottom:20px;
+    color: white; /* Agregado para que se vea el texto */
+}
+
+.client-info p{
+    color:#d4d4d8;
+    font-size:17px;
+    line-height:1.6;
+}
+
+/*============================*/
+/* =========================================================
+   CLIENTES - ESCRITORIO GRANDE
+   1600px en adelante
+========================================================= */
+
+@media (min-width: 1600px) {
+
+    .clients-section {
+        width: min(94vw, 1700px);
+        padding: 70px 0 90px;
+    }
+
+    .clients-title {
+        font-size: clamp(68px, 3.6vw, 84px);
+        line-height: 1.05;
+        margin-bottom: 72px;
+    }
+
+    .clients-container {
+        gap: clamp(42px, 3vw, 64px);
+    }
+
+    .client-card {
+        max-width: 440px;
+        min-height: 500px;
+        border-radius: 28px;
+    }
+
+    .client-image {
+        height: 315px;
+        border-radius: 28px 28px 0 0;
+    }
+
+    .client-image img {
+        width: 285px;
+    }
+
+    .client-info {
+        padding: 34px 38px 42px;
+    }
+
+    .client-category {
+        font-size: 15px;
+        padding: 4px 11px;
+        margin-bottom: 16px;
+    }
+
+    .client-info h2 {
+        font-size: 36px;
+        line-height: 1.15;
+        margin-bottom: 22px;
+    }
+
+    .client-info p {
+        font-size: 20px;
+        line-height: 1.55;
+    }
+}
+
+
+/* =========================================================
+   CLIENTES - ESCRITORIO EXTRA GRANDE
+   2100px en adelante / 2560x1440
+========================================================= */
+
+@media (min-width: 2100px) {
+
+    .clients-section {
+        width: min(94vw, 2200px);
+        padding: 90px 0 110px;
+    }
+
+    .clients-title {
+        font-size: clamp(92px, 3.7vw, 112px);
+        line-height: 1.02;
+        margin-bottom: 88px;
+    }
+
+    .clients-container {
+        gap: clamp(58px, 3vw, 90px);
+    }
+
+    .client-card {
+        max-width: 590px;
+        min-height: 650px;
+        border-radius: 38px;
+    }
+
+    .client-image {
+        height: 410px;
+        border-radius: 38px 38px 0 0;
+    }
+
+    .client-image img {
+        width: 370px;
+    }
+
+    .client-info {
+        padding: 44px 52px 56px;
+    }
+
+    .client-category {
+        font-size: 19px;
+        padding: 6px 15px;
+        margin-bottom: 22px;
+    }
+
+    .client-info h2 {
+        font-size: 48px;
+        line-height: 1.12;
+        margin-bottom: 28px;
+    }
+
+    .client-info p {
+        font-size: 26px;
+        line-height: 1.5;
+    }
+}
+
+@media(max-width:1200px){
+    .clients-container{
+        flex-direction:column;
+        align-items:center;
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+    }
+    
+    .client-card{
+        width:90%;
+        max-width:500px;
+    }
+}
+
+@media (max-width:1200px){
+
+    .clients-section{
+        padding:45px 20px 70px;
+    }
+
+    .clients-title{
+        font-size:50px;
+        margin-bottom:45px;
+    }
+
+    .clients-container{
+        gap:20px;
+    }
+
+    .client-card{
+        max-width:280px;
+    }
+
+    .client-image{
+        height:220px;
+    }
+
+    .client-image img{
+        width:190px;
+    }
+
+}
+@media (max-width:992px){
+
+    .clients-title{
+        font-size:42px;
+    }
+
+    .clients-container{
+
+        flex-direction:column;
+
+        align-items:center;
+
+        gap:25px;
+
+    }
+
+    .client-card{
+
+        width:100%;
+
+        max-width:500px;
+
+        min-height:auto;
+
+    }
+
+    .client-image{
+
+        height:220px;
+
+    }
+
+    .client-image img{
+
+        width:190px;
+
+    }
+
+}
+@media (max-width:576px){
+
+    .clients-section{
+
+        padding:35px 15px 50px;
+
+    }
+
+    .clients-title{
+
+        font-size:34px;
+
+        margin-bottom:35px;
+
+    }
+
+    .client-card{
+
+        width:100%;
+
+        max-width:100%;
+
+        border-radius:18px;
+
+    }
+
+    .client-image{
+
+        height:180px;
+
+        border-radius:18px 18px 0 0;
+
+    }
+
+    .client-image img{
+
+        width:150px;
+
+    }
+
+    .client-info{
+
+        padding:22px;
+
+    }
+
+    .client-category{
+
+        font-size:12px;
+
+    }
+
+    .client-info h2{
+
+        font-size:24px;
+
+        margin-bottom:15px;
+
+    }
+
+    .client-info p{
+
+        font-size:15px;
+
+        line-height:1.5;
+
+    }
+
+}
